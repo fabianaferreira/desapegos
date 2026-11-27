@@ -1,0 +1,40 @@
+:root{
+  --bg:#faf7f2; --card:#fff; --txt:#2b2622; --sub:#6f665e; --linha:#e8e1d8;
+  --acento:#b5562f; --ok:#2f7d4f; --reserv:#b8860b; --vend:#8a8580; --raio:14px;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.45}
+.topo{padding:28px 18px 10px;text-align:center}
+.topo h1{margin:0;font-size:clamp(1.6rem,5vw,2.3rem)}
+.topo p{margin:6px 0 0;color:var(--sub)}
+.filtros{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 14px;border-bottom:1px solid var(--linha);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center}
+.chips{display:flex;gap:8px;overflow-x:auto;max-width:100%;padding-bottom:2px;scrollbar-width:none}
+.chip{border:1px solid var(--linha);background:var(--card);color:var(--txt);border-radius:999px;padding:7px 14px;font-size:.92rem;white-space:nowrap;cursor:pointer}
+.chip.ativo{background:var(--txt);color:#fff;border-color:var(--txt)}
+.toggle{font-size:.92rem;color:var(--sub);display:flex;gap:6px;align-items:center;white-space:nowrap}
+main{max-width:1100px;margin:0 auto;padding:18px 14px 40px}
+.aviso{text-align:center;color:var(--sub)}
+.grade{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--linha);border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column}
+.card.vendido{opacity:.6}
+.fotos{position:relative;aspect-ratio:4/3;background:#efe9e1}
+.trilho{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.trilho::-webkit-scrollbar,.chips::-webkit-scrollbar{display:none}
+.trilho img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;cursor:zoom-in}
+.semfoto{display:flex;height:100%;align-items:center;justify-content:center;color:var(--sub);font-size:.9rem}
+.contador{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.55);color:#fff;font-size:.75rem;padding:2px 8px;border-radius:999px}
+.selo{position:absolute;left:8px;top:8px;color:#fff;font-size:.78rem;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--ok)}
+.selo.reservado{background:var(--reserv)} .selo.vendido{background:var(--vend)}
+.corpo{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.corpo h2{margin:0;font-size:1.08rem}
+.preco{font-size:1.25rem;font-weight:700;color:var(--acento)}
+.preco s{color:var(--sub);font-weight:400;font-size:.95rem;margin-left:6px}
+.desc{margin:0;color:var(--sub);font-size:.94rem;white-space:pre-line}
+.meta{font-size:.82rem;color:var(--sub)}
+.botao{margin-top:auto;display:block;text-align:center;background:#25a35a;color:#fff;text-decoration:none;font-weight:600;padding:11px;border-radius:10px}
+.rodape{text-align:center;color:var(--sub);font-size:.8rem;padding:20px}
+.visor{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:20;display:flex;align-items:center;justify-content:center}
+.visor[hidden]{display:none}
+.visor img{max-width:100%;max-height:100%;object-fit:contain}
+.visor button{position:absolute;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer;padding:10px 16px}
+.visor-fechar{top:4px;right:4px}.ant{left:0}.prox{right:0}

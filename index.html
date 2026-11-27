@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desapegos</title>
+<meta name="description" content="Itens à venda">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <h1 id="titulo">Desapegos</h1>
+  <p id="subtitulo"></p>
+</header>
+
+<nav class="filtros" aria-label="Filtros">
+  <div id="categorias" class="chips"></div>
+  <label class="toggle"><input type="checkbox" id="ocultarVendidos"> Ocultar vendidos</label>
+</nav>
+
+<main>
+  <p id="aviso" class="aviso">Carregando itens…</p>
+  <section id="lista" class="grade"></section>
+</main>
+
+<div id="visor" class="visor" hidden>
+  <button class="visor-fechar" aria-label="Fechar">×</button>
+  <button class="visor-nav ant" aria-label="Foto anterior">‹</button>
+  <img alt="">
+  <button class="visor-nav prox" aria-label="Próxima foto">›</button>
+</div>
+
+<footer class="rodape">Atualizado automaticamente a partir da planilha.</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
