@@ -3,25 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#868873">
 <title>Desapegos</title>
 <meta name="description" content="Itens à venda">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="topo">
-  <h1 id="titulo">Desapegos</h1>
+  <a href="#/" class="marca"><h1 id="titulo">Desapegos</h1></a>
   <p id="subtitulo"></p>
 </header>
 
-<nav class="filtros" aria-label="Filtros">
-  <div id="categorias" class="chips"></div>
-  <label class="toggle"><input type="checkbox" id="ocultarVendidos"> Ocultar vendidos</label>
-</nav>
+<div id="vistaLista">
+  <nav class="filtros" aria-label="Filtros">
+    <div id="categorias" class="chips"></div>
+    <label class="toggle"><input type="checkbox" id="ocultarVendidos"> Ocultar vendidos</label>
+  </nav>
+  <main class="conteudo">
+    <p id="aviso" class="aviso">Carregando itens…</p>
+    <section id="lista" class="grade"></section>
+  </main>
+</div>
 
-<main>
-  <p id="aviso" class="aviso">Carregando itens…</p>
-  <section id="lista" class="grade"></section>
-</main>
+<main id="vistaProduto" class="conteudo produto" hidden></main>
 
 <div id="visor" class="visor" hidden>
   <button class="visor-fechar" aria-label="Fechar">×</button>

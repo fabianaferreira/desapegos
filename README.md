@@ -18,6 +18,8 @@ Edite a planilha. O site lê a planilha toda vez que alguém abre a página (o G
 | Estado | não | Usado, ótimo estado |
 | Medidas | não | 2,10 x 0,90 m |
 
+Qualquer outra coluna que você criar (ex.: Marca, Voltagem, Cor) aparece automaticamente na seção Detalhes da página do produto.
+
 Linhas sem Nome são ignoradas. Itens vendidos vão para o fim da lista.
 
 ## Configuração
