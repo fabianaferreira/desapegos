@@ -36,7 +36,7 @@
       const o = { extras: [] };
       cab.forEach((h, i) => {
         const v = (r[i] || "").trim();
-        if (!h.k) return;
+        if (!h.k || h.k.startsWith("pasta")) return;
         if (CONHECIDAS.includes(h.k)) o[h.k] = v;
         else if (v) o.extras.push([h.rotulo, v]);
       });

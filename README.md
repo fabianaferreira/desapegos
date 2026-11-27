@@ -13,6 +13,7 @@ Edite a planilha. O site lê a planilha toda vez que alguém abre a página (o G
 | Preço original | não | 2500 (aparece riscado) |
 | Descrição | não | Texto livre |
 | Fotos | não | Um ou mais links, separados por espaço ou vírgula. Links do Google Drive são convertidos automaticamente (o arquivo precisa estar como "Qualquer pessoa com o link"). |
+| Pasta de fotos | não | Link de uma pasta do Drive com as fotos do item. O script `apps-script.gs` (menu Desapegos na planilha) preenche a coluna Fotos a partir dela. |
 | Status | não | Disponível, Reservado ou Vendido |
 | Categoria | não | Móveis (vira filtro no topo) |
 | Estado | não | Usado, ótimo estado |
