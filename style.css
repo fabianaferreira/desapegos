@@ -13,10 +13,13 @@ button{font:inherit}
 a{color:inherit}
 
 /* Topo */
-.topo{background:var(--terracota);color:#fff;padding:34px 18px 28px;text-align:center}
+.topo{background:var(--terracota);color:#fff;padding:38px 18px 32px;text-align:center}
 .marca{text-decoration:none}
 .topo h1{margin:0;font-size:clamp(1.7rem,5.5vw,2.5rem);font-weight:700;letter-spacing:-.01em}
-.topo p{margin:6px 0 0;opacity:.92}
+.topo p{margin:10px auto 0;opacity:.95;max-width:620px;font-size:clamp(.95rem,2.6vw,1.08rem);line-height:1.55}
+.infos{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.infos li{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:500}
+.infos-produto{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:.92rem;color:var(--sub)}
 
 /* Filtros */
 .filtros{position:sticky;top:0;z-index:5;background:rgba(250,246,241,.94);backdrop-filter:blur(8px);padding:12px 14px;border-bottom:1px solid var(--linha);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center}

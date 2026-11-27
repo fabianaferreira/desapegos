@@ -206,6 +206,11 @@
     acoes.appendChild(comp);
     info.appendChild(acoes);
     if (it.st === "vendido") info.appendChild(el("div", "vendido-aviso", "Este item já foi vendido."));
+    else if (INFOS.length) {
+      const ul = el("ul", "infos-produto");
+      INFOS.forEach(([ic, t]) => ul.appendChild(el("li", null, ic + " " + t)));
+      info.appendChild(ul);
+    }
 
     if (it.descricao) {
       const b = el("section", "bloco"); b.appendChild(el("h3", null, "Descrição")); b.appendChild(el("p", null, it.descricao)); info.appendChild(b);
@@ -240,6 +245,8 @@
   // ---------- início ----------
   if (cfg.titulo) $("#titulo").textContent = cfg.titulo;
   $("#subtitulo").textContent = cfg.subtitulo || "";
+  const INFOS = [["📍", cfg.local], ["📦", cfg.retirada]].filter((i) => i[1]);
+  INFOS.forEach(([ic, t]) => { const li = el("li"); li.appendChild(el("span", null, ic)); li.appendChild(document.createTextNode(" " + t)); $("#infos").appendChild(li); });
   $("#ocultarVendidos").onchange = desenharLista;
 
   async function carregar() {

@@ -2,8 +2,12 @@
 // Edite só este arquivo.
 window.DESAPEGOS_CONFIG = {
   // Título que aparece no topo da página
-  titulo: "Desapegos da Fabiana",
-  subtitulo: "Itens à venda. Retirada combinada por mensagem.",
+  titulo: "Desapegos da Fabi e do Lucas",
+  subtitulo: "Estamos em reforma e abrindo mão de alguns itens que sempre foram cuidados com muito carinho. Quem sabe algum deles não ganha um novo lar com você?",
+
+  // Informações que aparecem em destaque no topo e na página de cada item
+  local: "Niterói/RJ, Brasil",
+  retirada: "Retirada por conta do comprador",
 
   // Link CSV da planilha (ela precisa estar como "Qualquer pessoa com o link: Leitor")
   // Deixe vazio para ver os itens de exemplo.
