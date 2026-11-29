@@ -232,6 +232,7 @@
     const m = location.hash.match(/^#\/item\/(.+)$/);
     const it = m && itens.find((i) => i.slug === decodeURIComponent(m[1]));
     $("#vistaLista").hidden = !!it; $("#vistaProduto").hidden = !it;
+    document.body.classList.toggle("em-produto", !!it);
     visor.hidden = true;
     if (it) { carAtual = paginaProduto(it); document.title = it.nome + " · " + (cfg.titulo || "Desapegos"); window.scrollTo(0, 0); }
     else { carAtual = null; document.title = cfg.titulo || "Desapegos"; }

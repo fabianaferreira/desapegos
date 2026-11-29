@@ -19,6 +19,10 @@ a{color:inherit}
 .topo p{margin:10px auto 0;opacity:.95;max-width:620px;font-size:clamp(.95rem,2.6vw,1.08rem);line-height:1.55}
 .infos{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .infos li{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:500}
+/* Topo compacto na página do produto */
+.em-produto .topo{padding:16px 18px}
+.em-produto .topo h1{font-size:clamp(1.15rem,4.5vw,1.5rem)}
+.em-produto #subtitulo,.em-produto #infos{display:none}
 .infos-produto{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:.92rem;color:var(--sub)}
 
 /* Filtros */
